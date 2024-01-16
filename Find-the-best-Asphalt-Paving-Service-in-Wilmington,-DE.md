@@ -46,10 +46,13 @@ In the world of asphalt and concrete, Whites Custom Paving stands as a beacon of
 
 ## FAQS
 **Q: What services does Whites Custom Paving offer in Wilmington, DE?**
+
 A: Whites Custom Paving provides a range of services, including asphalt paving, driveway resurfacing, parking lot paving, commercial asphalt paving, concrete repairs, asphalt removal, and installation.
 
 **Q: How can I contact Whites Custom Paving for a consultation?**
+
 A: You can easily reach us by phone at (302) 983-9198 or through our website's contact form. We're here to answer your questions and schedule a consultation.
 
 **Q: What sets Whites Custom Paving apart from other paving contractors?**
+
 A: We stand out due to our commitment to excellence, personalized approach, and the seamless integration of asphalt and concrete services. Our experienced team ensures quality results for every project.
